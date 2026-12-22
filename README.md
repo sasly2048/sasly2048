@@ -31,7 +31,7 @@
 - **[KiteGlance](https://github.com/sasly2048/Kite-Glance)** — native Windows desktop widget for Zerodha portfolios. Live P&L, per-holding breakdown, day change. WPF/.NET 8, DWM acrylic backdrop, Windows DPAPI credential storage.
 - **[cc-atlas](https://github.com/sasly2048/cc-atlas)** - A CLI that turns Claude Code sessions into actionable insights—all offline.
 - **[codex-atlas](https://github.com/sasly2048/codex-atlas)** - A CLI that turns Codex sessions into actionable insights—all offline.
-- **[Streak Goals](https://github.com/sasly2048/streak-goals)** — Android habit tracker with daily goals, a Letterboxd Top 500 tracker, nudges and home screen widgets. Flutter/Kotlin, a fork of [Streak](https://github.com/InlitX/streak) by InlitX.
+- **[Streak Goals](https://github.com/sasly2048/streak-goals)** — Android habit tracker with daily goals, nudges, home screen widgets, and optional Letterboxd and YouTube connectors. Flutter/Kotlin, a fork of [Streak](https://github.com/InlitX/streak) by InlitX.
 - **[Password Management Toolkit](https://github.com/sasly2048/Password_Management_Toolkit)** — C: strength checker + random generator.
 - **[Voting DApp](LINK)** — Solidity contract deployed on Sepolia ([`0x...`](ETHERSCAN_LINK)). React + Ethers.js frontend, MetaMask auth.
 
