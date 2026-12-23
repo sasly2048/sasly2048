@@ -28,22 +28,20 @@
 
 ### Also on GitHub
 
-- **[KiteGlance](https://github.com/sasly2048/Kite-Glance)** — native Windows desktop widget for Zerodha portfolios. Live P&L, per-holding breakdown, day change. WPF/.NET 8, DWM acrylic backdrop, Windows DPAPI credential storage.
+- **[KiteGlance](https://github.com/sasly2048/KiteGlance)** — native Windows desktop widget for Zerodha portfolios. Live P&L, per-holding breakdown, day change. WPF/.NET 8, DWM acrylic backdrop, Windows DPAPI credential storage.
 - **[cc-atlas](https://github.com/sasly2048/cc-atlas)** - A CLI that turns Claude Code sessions into actionable insights—all offline.
 - **[codex-atlas](https://github.com/sasly2048/codex-atlas)** - A CLI that turns Codex sessions into actionable insights—all offline.
 - **[Streak Goals](https://github.com/sasly2048/streak-goals)** — Android habit tracker with daily goals, nudges, home screen widgets, and optional Letterboxd and YouTube connectors. Flutter/Kotlin, a fork of [Streak](https://github.com/InlitX/streak) by InlitX.
-- **[Password Management Toolkit](https://github.com/sasly2048/Password_Management_Toolkit)** — C: strength checker + random generator.
-- **[Voting DApp](LINK)** — Solidity contract deployed on Sepolia ([`0x...`](ETHERSCAN_LINK)). React + Ethers.js frontend, MetaMask auth.
+- **[Password Management Toolkit](https://github.com/sasly2048/Password-Management-Toolkit)** — C: strength checker + random generator.
+- **[Voting DApp](https://github.com/sasly2048/Smart-Contracts-)** — Solidity contract deployed on Sepolia ([`0x0fB1…ecb9`](https://sepolia.etherscan.io/address/0x0fB16b4387078aC97F4Bf9c985a9df292cc6ecb9)). Vanilla JS + Ethers.js frontend, MetaMask auth.
 
-<h3 align>Like what I'm doing?</h3>
+<h3 align="center">Like what I'm doing?</h3>
 
 <div align="center">
   <a href="https://ko-fi.com/sasly204800" style="margin-right: 12px;">
     <img src="https://storage.ko-fi.com/cdn/kofi6.png?v=6"
          height="50"
          alt="Support me on Ko-fi" />
-  </a>
-
   </a>
 </div>
 
